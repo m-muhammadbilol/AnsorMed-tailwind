@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnsorMed</title>
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body >
+    <!-- header -->
+
+    <header class="w-[100%] max-w-[1140px] pl-[20px] pr-[20px] ml-auto mr-auto  flex justify-between items-center pt-[24px]   pb-[24px]">
+        <div class="flex items-center gap-[16px] ">
+            <img class="h-[50px] w-[50px]" src="./images/logo-icon.svg" alt="Logo">
+            <h3 class="w-[119px] font-bold h-[33px] text-[24px]" >AnsorMed</h3>
+        </div>
+        <div class="flex items-center text-[#222222] max-[960px]:hidden">
+            <ul class="flex items-center pl-[70px] ">
+                <li class="hover:bg-[#0EB4C1]  rounded-[8px]  ml-[32px] p-[5px] hover:text-white hover:scale-110">
+                <a  href="#">XIZMATLAR</a>
+                </li>
+                <li class="hover:bg-[#0EB4C1]  rounded-[8px]  ml-[32px] p-[5px] hover:text-white hover:scale-110">
+                    <a href="#">DORILAR</a>
+                </li>
+                <li class="hover:bg-[#0EB4C1]  rounded-[8px]  ml-[32px] p-[5px] hover:text-white hover:scale-110">
+                    <a href="#">ASAL</a>
+                </li>
+                <li class="hover:bg-[#0EB4C1]  rounded-[8px]  ml-[32px] p-[5px] hover:text-white hover:scale-110">
+                    <a href="#">KONTAKTLAR</a>
+                </li>
+                <li class="hover:bg-[#0EB4C1]  rounded-[8px]  ml-[32px] p-[5px] hover:text-white hover:scale-110">
+                    <a href="#">BLOG</a>
+                </li>
+            </ul>
+            
+        </div>
+        <div class="flex items-center hover:scale-110 max-[960px]:hidden">
+            <button class=" font-bold bg-[#DE2E54] border-[2px] border-[#DE2E54] rounded-[8px] h-[47px] w-[189px] text-white">
+                
+            <a href="#" class="uppercase" >  Qabulga yozilish</a>
+        </button>
+        </div>
+        <input hidden type="checkbox" id="burger" > 
+        <label  for="burger"  class="hidden  max-[960px]:block hover:bg-[#0EB4C1]  p-2 hover:scale-125 border-white-100 rounded-[12px]">
+            <svg   width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path  d="M1.5 3C1.22386 3 1 3.22386 1 3.5C1 3.77614 1.22386 4 1.5 4H13.5C13.7761 4 14 3.77614 14 3.5C14 3.22386 13.7761 3 13.5 3H1.5ZM1 7.5C1 7.22386 1.22386 7 1.5 7H13.5C13.7761 7 14 7.22386 14 7.5C14 7.77614 13.7761 8 13.5 8H1.5C1.22386 8 1 7.77614 1 7.5ZM1 11.5C1 11.2239 1.22386 11 1.5 11H13.5C13.7761 11 14 11.2239 14 11.5C14 11.7761 13.7761 12 13.5 12H1.5C1.22386 12 1 11.7761 1 11.5Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd">
+                </path>
+             </svg>
+        </label>
+    </header>
+
+    <!-- /  header -->
+
+
+    <!-- main -->
+
+    <main>
+
+        <!-- hero -->
+         <section class=" max-[705px]:pl-[10px] flex justify-between h-[533px] bg-[#0EB4C1]   max-[1140px]:flex max-[1140px]:flex-col  max-[1140px]:h-[1070px]">
+            <div class=" max-[705px]:pl-[10px] max-[705px]:text-center w-[100%] max-w-[1140px] pl-[20px] pr-[20px] ml-auto mr-auto pl-[170px] pt-[120px] pb-[120px]
+            text-white">
+                <h3 class="max-[705px]:text-[24px]  max-[705px]:w-[250px] max-[705px]:font-medium text-[36px] font-bold pb-[16px] w-[500px]">
+                    Tabiiy davolash usullari yordamida <br> kasalliklardan xalos bo’ling.
+                </h3>
+
+                <p class="pb-[36px] font-normal text-[18px]">
+                    Hijoma, manual terapiya, zuluk va turli tabiiy <br> giyohlar eng ko’p uchraydigan kasalliklarni <br> yengishda yordam beradi. Sog’ligingizni o’z ishining <br> professionallariga ishonib topshiring.
+                </p>
+                
+                <button class=" hover:scale-110  font-bold bg-[#DE2E54] border-[2px] border-[#DE2E54] rounded-[8px] h-[47px] w-[189px] text-white">
+                    <a class="uppercase" href="#">Qabulga yozilish</a>
+                </button>
+
+            </div>
+            <div class="w-[100%] pl-[20px] pr-[20px] ml-auto mr-auto
+             "> 
+                <img class="absolute top-[127px]  max-[705px]:top-[190px]   max-[1140px]:pt-[500px]
+                 max-[705px]:w-[300px]  max-[385px]:w-[200px] " src="./images/hero-brat-img.png" alt="images">
+            </div>
+         </section>
+         <!-- / hero -->
+
+         <!-- xizmatlar -->
+          <section class="w-[100%] max-w-[1140px] pl-[20px] pr-[20px] ml-auto mr-auto pt-[120px] ">
+            <h3 class="text-[36px] font-bold text-center">
+                Xizmatlar
+            </h3>
+
+            <div class="flex max-[980px]:flex-col gap-[30px] items-center pt-[50px] pb-[50px] pl-[20px] rounded-[24px]  bg-[#dee7e7] m-[20px] max-[740px]:pb-[100px]  max-[420px]:h-[700px]">
+                <div>
+                    <img class="rounded-[24px] pr-[20px] w-[200px] h-[200px]"   src="./images/hijoma.png" alt="hijoma">
+                </div> 
+                <div>
+                    <h3 class=" font-bold text-[#222222] text-[24px]   max-[420px]:text-center">Hijoma</h3>   
+                    <p class=" font-normal text-[16px] text-[#444444] w-[700px] h-[96px] 
+                            max-[740px]:w-[300px] max-[420px]:w-[180px]  max-[420px]:text-center " >
+                        Imom Termiziy Abdulloh ibn Abbos raziyallohu anhumodan rivoyat qilgan <br> hadisda rasululloh sallallohu alayhi va sallam dedilar: «Sizlar hijoma <br> qiladigan kunlaringizning eng yaxshisi 17, 19 va 21-kunlardir» (bu kunlar hijrij-kamariy <br> hisobdagi oylar kunlaridir).
+                    </p>
+                </div>
+            </div>
+            
+            <div class="flex  max-[980px]:flex-col gap-[30px] items-center pt-[50px] pb-[50px] pl-[20px] rounded-[24px]  bg-[#dee7e7] m-[20px] max-[740px]:pb-[100px]  max-[420px]:h-[700px]" >
+                <div>
+                    <img class="rounded-[24px] pr-[20px] w-[200px] h-[200px]"   src="./images/massage.png" alt="hijoma">
+                </div> 
+                <div>
+                    <h3 class=" max-[420px]:text-center font-bold text-[#222222] text-[24px]">Manual terapiya</h3>   
+                    <p class=" max-[420px]:text-center font-normal text-[16px] text-[#444444] w-[700px] h-[96px] 
+                     max-[740px]:w-[300px] max-[420px]:w-[180px]" >
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla ac metus placerat, <br> pellentesque enim ac, rhoncus lectus. Maecenas et posuere lorem. Fusce sed <br> massa sit amet elit viverra hendrerit.            
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex  max-[980px]:flex-col gap-[30px] items-center pt-[50px] pb-[50px] pl-[20px] rounded-[24px]  bg-[#dee7e7] m-[20px] max-[740px]:pb-[100px]  max-[420px]:h-[800px]" >
+                <div>
+                    <img class="rounded-[24px] pr-[20px] w-[200px] h-[200px]"   src="./images/zuluk.jpg" alt="hijoma">
+                </div> 
+                <div>
+                    <h3 class=" max-[420px]:text-center font-bold text-[#222222] text-[24px]">Zuluk bilan davolash</h3>   
+                    <p class=" max-[420px]:text-center font-normal text-[16px] text-[#444444] w-[700px] h-[96px]
+                     max-[740px]:w-[300px] max-[420px]:w-[180px]" >
+                   Girudoterapiya (lot. hirūdō — «zuluk» va qad. yun. θεραπεία — «davolash») <br> — ma’lum kasalliklarni dorivor zuluklar (Hirudo medicinalis) yordamida davolash <br> usuli. Fizioterapevtik muolaja, muqobil tibbiyotga oid sanaladi. Bunday zuluklar <br> ushbu kichik sinf chuvchalchanglariga oid yagona tur hisoblanadi, qolganlari <br> shifobaxsh ta’sir ko’rsatmaydi.       
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex  max-[980px]:flex-col gap-[30px] items-center pt-[50px] pb-[50px] pl-[20px] rounded-[24px]  bg-[#dee7e7] m-[20px] max-[740px]:pb-[100px]  max-[420px]:h-[700px]" >
+                <div>
+                    <img class="rounded-[24px] pr-[20px] w-[200px] h-[200px]"   src="./images/asal.jpg" alt="hijoma">
+                </div> 
+                <div>
+                    <h3 class=" max-[420px]:text-center font-bold text-[#222222] text-[24px]">Tabiiy dori vositalari</h3>   
+                    <p class=" max-[420px]:text-center font-normal text-[16px] text-[#444444] w-[700px] h-[96px]
+                     max-[740px]:w-[300px] max-[420px]:w-[180px]" >
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla ac metus placerat, <br> pellentesque enim ac, rhoncus lectus. Maecenas et posuere lorem. Fusce sed <br> massa sit amet elit viverra hendrerit.
+                    </p>
+                </div>
+            </div>
+
+            <div class="text-center pt-[60px] pb-[120px]">
+                <button class="hover:scale-110  font-bold bg-[#DE2E54] border-[2px] border-[#DE2E54] rounded-[8px] h-[47px] w-[189px] text-white">
+                    <a class="uppercase" href="#">Qabulga yozilish</a>
+                </button>
+            </div>
+             
+             
+          </section>
+          <!-- / xizmatlar -->
+
+          <!-- connect -->
+           <section class="h-[253px] bg-[#0EB4C1] max-[620px]:h-[370px]  ">
+            <div class="w-[100%] max-w-[1140px] pl-[20px] pr-[20px] ml-auto mr-auto">
+                <div >
+                    <h3 class="text-center pt-[64px] text-white font-bold text-[36px]">Qabulga ro'yxatdan o'ting</h3>
+                </div>
+                <div class="text-center pt-[40px]    "> 
+                    <button class="hover:scale-110 max-[620px]:p-[15px]">
+                        <a href="#" class="max-[620px]:text-[10px] p-[10px] mr-[10px] uppercase pr-[40px] pl-[40px] text-white border-[2px] border-white rounded-[8px]  text-[15px] font-bold  "  >Qo'ng'iroq qilish</a>                                             
+                    </button>
+                        <button class="hover:scale-110 max-[620px]:p-[15px]">
+                            <a href="#" class="max-[620px]:text-[10px] p-[10px] ml-[10px]  uppercase pr-[40px] pl-[40px] text-white border-[2px] border-white rounded-[8px]  text-[15px] font-bold ">telegramdan yozish</a>
+                        </button>
+                </div>
+            </div>
+           </section>
+           <!-- / connect -->
+
+    </main>
+
+    <!-- / main -->
+
+    <!-- footer -->
+
+    <footer class="h-[98px] bg-black ">
+
+    <div class="flex items-center pt-[24px] pb-[24px] justify-between w-[100%] max-w-[1140px] pl-[20px] pr-[20px] ml-auto mr-auto  ">
+        <div class="flex items-center gap-[16px] ">
+            <img class="h-[50px] w-[50px]" src="./images/logo-icon.svg" alt="Logo">
+            <h3 class="w-[119px] font-bold h-[33px] text-[24px] text-white" >AnsorMed</h3>
+        </div>
+
+         <div class="flex items-center text-white max-[770px]:hidden">
+            <ul class="flex items-center pl-[70px] ">
+                <li class=" rounded-[8px]  ml-[32px] p-[5px]  hover:scale-110">
+                <a  href="#">XIZMATLAR</a>
+                </li>
+                <li class="  rounded-[8px]  ml-[32px] p-[5px] hover:scale-110">
+                    <a href="#">DORILAR</a>
+                </li>
+                <li class="  rounded-[8px]  ml-[32px] p-[5px] hover:scale-110">
+                    <a href="#">ASAL</a>
+                </li>
+                <li class=" rounded-[8px]  ml-[32px] p-[5px]  hover:scale-110">
+                    <a href="#">KONTAKTLAR</a>
+                </li>
+                <li class=" rounded-[8px]  ml-[32px] p-[5px]  hover:scale-110">
+                    <a href="#">BLOG</a>
+                </li>
+            </ul>
+            
+        </div>
+    </div>
+
+    </footer>
+
+</body>
+</html>
